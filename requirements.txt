@@ -1,9 +1,0 @@
-torch
-torchvision
-torchaudio
-einops
-hydra-core
-spacy==3.7.6
-ffmpeg-python
-cymem
-cython
